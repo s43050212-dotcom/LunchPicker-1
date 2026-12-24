@@ -1,0 +1,16 @@
+C:\Users\user\Desktop\LunchPicker\bin\Debug\net9.0-windows\LunchPicker.exe
+C:\Users\user\Desktop\LunchPicker\bin\Debug\net9.0-windows\LunchPicker.deps.json
+C:\Users\user\Desktop\LunchPicker\bin\Debug\net9.0-windows\LunchPicker.runtimeconfig.json
+C:\Users\user\Desktop\LunchPicker\bin\Debug\net9.0-windows\LunchPicker.dll
+C:\Users\user\Desktop\LunchPicker\bin\Debug\net9.0-windows\LunchPicker.pdb
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\LunchPicker.Form1.resources
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\LunchPicker.csproj.GenerateResource.cache
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\LunchPicker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\LunchPicker.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\LunchPicker.AssemblyInfo.cs
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\LunchPicker.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\LunchPicker.dll
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\refint\LunchPicker.dll
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\LunchPicker.pdb
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\LunchPicker.genruntimeconfig.cache
+C:\Users\user\Desktop\LunchPicker\obj\Debug\net9.0-windows\ref\LunchPicker.dll
